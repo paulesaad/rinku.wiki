@@ -1,9 +1,9 @@
-=== Intention: 
+=== Intention: ===
 
 This application is targeted to both conference settings and one-to-one interactions to expedite the sharing of contact & social network information in a seamless way.
 
 
-=== Walk-through:
+=== Walk-through: ===
 
 
 
